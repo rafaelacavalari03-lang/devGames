@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <!-- Configura os caracteres e a adaptação da página às telas. -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Título exibido na aba do navegador. -->
+    <title>Dev Games</title>
+
+    <!-- Conecta o HTML ao arquivo CSS. -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- CABEÇALHO: apresenta a identidade do site. -->
+    <header>
+        <h1>🎮 DEV GAMES DA 262N</h1>
+        <p>Seu próximo nível começa aqui.</p>
+        <small>Senac São Leopoldo | Tecnologia</small>
+    </header>
+
+    <!-- CONTEÚDO PRINCIPAL -->
+    <main>
+
+        <h2>Jogos para todos e todas 🚀🚀🚀</h2>
+
+        <!-- CATÁLOGO: agrupa todos os produtos da loja. -->
+        <section class="catalogo">
+
+            <!--
+                Cada article representa um produto.
+                class: permite aplicar estilos CSS.
+                src: indica o caminho da imagem.
+                alt: descreve a imagem.
+                onclick: executa uma função JavaScript ao clicar.
+                id: identifica um elemento único no HTML.
+            -->
+
+            <!-- PRODUTO 1 - Índice 0 -->
+            <article class="produto">
+
+                <img src="imagens/gta 3.jpg" alt="God of War Ragnarök">
+                <h3>gta3</h3>
+                <p class="preco">R$ 199,90</p>
+
+                <!-- Controles para alterar a quantidade do produto. -->
+                <div class="quantidade">
+
+                    <!-- Remove uma unidade do jogo. -->
+                    <button onclick="removerJogo(0)">−</button>
+
+                    <!-- Quantidade atualizada pelo JavaScript. -->
+                    <span id="qtd0">0</span>
+
+                    <!-- Adiciona uma unidade do jogo. -->
+                    <button onclick="adicionarJogo(0)">+</button>
+
+                </div>
+            </article>
+
+            <!-- PRODUTO 2 - Índice 1 -->
+            <article class="produto">
+
+                <img src="imagens/gta 4.jpg" alt="Spider-Man 2">
+                <h3>gta4</h3>
+                <p class="preco">R$ 249,90</p>
+
+                <div class="quantidade">
+                    <button onclick="removerJogo(1)">−</button>
+                    <span id="qtd1">0</span>
+                    <button onclick="adicionarJogo(1)">+</button>
+                </div>
+
+            </article>
+
+            <!-- PRODUTO 3 - Índice 2 -->
+            <article class="produto">
+
+                <img src="imagens/gta 5.jpg" alt="EA Sports FC 26">
+                <h3>gta5</h3>
+                <p class="preco">R$ 299,90</p>
+
+                <div class="quantidade">
+                    <button onclick="removerJogo(2)">−</button>
+                    <span id="qtd2">0</span>
+                    <button onclick="adicionarJogo(2)">+</button>
+                </div>
+
+            </article>
+
+            <!-- PRODUTO 4 - Índice 3 -->
+            <article class="produto">
+
+                <img src="imagens/gta 6.jpg" alt="Gran Turismo 7">
+                <h3>gta6</h3>
+                <p class="preco">R$ 179,90</p>
+
+                <div class="quantidade">
+                    <button onclick="removerJogo(3)">−</button>
+                    <span id="qtd3">0</span>
+                    <button onclick="adicionarJogo(3)">+</button>
+                </div>
+
+            </article>
+
+            <!-- PRODUTO 5 - Índice 4 -->
+            <article class="produto">
+
+                <img src="imagens/minecraft.jpg" alt="GTA VI">
+                <h3>minecraft</h3>
+                <p class="preco">R$ 149,90</p>
+
+                <div class="quantidade">
+                    <button onclick="removerJogo(4)">−</button>
+                    <span id="qtd4">0</span>
+                    <button onclick="adicionarJogo(4)">+</button>
+                </div>
+
+            </article>
+
+            <!-- PRODUTO 6 - Índice 5 -->
+            <article class="produto">
+
+                <img src="imagens/last.webp" alt="The Last of Us Part I">
+                <h3>The Last of Us Part I</h3>
+                <p class="preco">R$ 199,90</p>
+
+                <div class="quantidade">
+                    <button onclick="removerJogo(5)">−</button>
+                    <span id="qtd5">0</span>
+                    <button onclick="adicionarJogo(5)">+</button>
+                </div>
+
+            </article>
+
+        </section>
+
+        <!-- CARRINHO DE COMPRAS -->
+        <section class="carrinho">
+
+            <h2>🛒 Carrinho de compras</h2>
+
+            <!-- Lista preenchida pelo JavaScript com os jogos selecionados. -->
+            <ul id="lista"></ul>
+
+            <!-- Campo para digitar o cupom de desconto. -->
+            <label for="cupom">Cupom promocional (DEV10)</label>
+
+            <!-- oninput executa a função sempre que o usuário digita. -->
+            <input
+                id="cupom"
+                type="text"
+                oninput="atualizarTela()"
+                placeholder="Digite o cupom"
+            >
+
+            <!-- Exibe a mensagem de validação do cupom. -->
+            <p id="avisoCupom"></p>
+
+            <!-- Seleção da forma de pagamento. -->
+            <label for="pagamento">Forma de pagamento</label>
+
+            <!-- onchange executa a função quando a opção é alterada. -->
+            <select id="pagamento" onchange="atualizarTela()">
+
+                <option value="pix">Pix (5% de desconto)</option>
+                <option value="credito">Cartão de crédito</option>
+                <option value="debito">Cartão de débito</option>
+
+            </select>
+
+            <!-- Valores calculados e atualizados pelo JavaScript. -->
+            <p>Subtotal: <strong id="subtotal"></strong></p>
+
+            <p>Desconto: <strong id="desconto"></strong></p>
+
+            <p class="total">Total: <strong id="total"></strong></p>
+
+            <!-- Executa a função responsável por finalizar a compra. -->
+            <button onclick="finalizarCompra()">
+                Finalizar compra
+            </button>
+
+            <!-- Executa a função responsável por zerar o carrinho. -->
+            <button class="secundario" onclick="limparCarrinho()">
+                Limpar carrinho
+            </button>
+
+            <!-- Exibe mensagens de sucesso ou erro. -->
+            <p id="mensagem" role="status"></p>
+
+        </section>
+
+    </main>
+
+    <!-- RODAPÉ: informações complementares do site. -->
+    <footer>
+        Projeto educacional • Preços fictícios • Sem vendas reais
+    </footer>
+
+    <!-- Conecta o HTML ao JavaScript responsável pela lógica do sistema. -->
+    <script src="script.js"></script>
+
+</body>
+</html>
