@@ -39,3 +39,23 @@ o dev games e um projeto que consiste no desenvolvimento de uma loja virtual de 
 - interação com elementos da interface
 - simulação de compras
 - navegação entre os produtos
+  
+---
+estrutura do projeto
+
+<img width="173" height="126" alt="image" src="https://github.com/user-attachments/assets/00a8510a-cfb2-415b-a3b4-34306ef33384" />
+
+---
+## conhecimentos aplicados
+
+- variaveis e tipos de dados
+- operadores artiméticos e relacionais
+- - estruturas condicionais
+- Arrays e funções
+- Manipulação dom (básica)
+- eventos em JS
+- estilização com CSS
+
+<p align ="center">
+<strong> DevGames | desenvolvido por: Rafaela |  São Leopoldo 14/12/2026 </strong>
+</p>
