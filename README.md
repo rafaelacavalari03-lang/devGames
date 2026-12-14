@@ -33,3 +33,9 @@ o dev games e um projeto que consiste no desenvolvimento de uma loja virtual de 
 
 ## funcionalidades 
 
+- catalogo de jogos
+- exibicao de imagens e preços
+- apresentação de informações do produto
+- interação com elementos da interface
+- simulação de compras
+- navegação entre os produtos
