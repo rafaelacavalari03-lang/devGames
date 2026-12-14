@@ -9,13 +9,27 @@
 
 ## sobre o projeto 
 
-o dev games e um projeto que consiste no desenvolvimento de uma loja virtual de jogos, proporcionando uma experiencia de navegacao intuitiva, moderna e interativa.
+o dev games e um projeto que consiste no desenvolvimento de uma loja virtual de jogos, proporcionando uma experiencia de navegação intuitiva, moderna e interativa.
 
 ---
 # tecnologia utilizadas 
--html
--css
--javascript
 
 
---
+- HTML
+- CSS
+- JavaScript
+
+
+---
+## objetivos
+
+- aplicar conceitos de logica de programação
+- desenvolver interfaces web
+- manipular elementos HTML com Javascript
+- trabalhar com organização e estruturação do codigo
+- utilizar Git e Github para versionamento
+
+---
+
+## funcionalidades 
+
