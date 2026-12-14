@@ -50,7 +50,7 @@ estrutura do projeto
 
 - variaveis e tipos de dados
 - operadores artiméticos e relacionais
-- - estruturas condicionais
+- estruturas condicionais
 - Arrays e funções
 - Manipulação dom (básica)
 - eventos em JS
